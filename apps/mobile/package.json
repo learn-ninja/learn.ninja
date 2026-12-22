@@ -28,7 +28,7 @@
     "@rn-primitives/slot": "^1.5.2",
     "@workspace/player-core": "^0.0.0",
     "@workspace/spec": "^0.0.0",
-    "better-auth": "^1.7.12",
+    "better-auth": "^1.7.31",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "d3-geo": "^3.1.1",
